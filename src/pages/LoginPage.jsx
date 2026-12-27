@@ -32,13 +32,6 @@ export function LoginPage({ onLoginSuccess, notify }) {
     }
   };
 
-  const quickFill = (u, p, t = '') => {
-    setUsername(u);
-    setPassword(p);
-    setExamToken(t);
-    setError('');
-  };
-
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 flex items-center justify-center p-4">
       <div className="w-full max-w-md">
@@ -140,36 +133,6 @@ export function LoginPage({ onLoginSuccess, notify }) {
               <ArrowRight className="w-4 h-4" />
             </button>
           </form>
-
-          {/* Demo Quick-Fill */}
-          <div className="mt-6 pt-5 border-t border-slate-100">
-            <p className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2.5 text-center">
-              Akun Uji Coba Cepat
-            </p>
-            <div className="grid grid-cols-3 gap-2">
-              <button
-                type="button"
-                onClick={() => quickFill('admin', 'admin123')}
-                className="px-2 py-2 rounded-lg bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-xs font-semibold text-slate-700 transition-colors"
-              >
-                Admin / Guru
-              </button>
-              <button
-                type="button"
-                onClick={() => quickFill('pengawas', 'pengawas123')}
-                className="px-2 py-2 rounded-lg bg-slate-100 hover:bg-amber-50 hover:text-amber-700 text-xs font-semibold text-slate-700 transition-colors"
-              >
-                Pengawas
-              </button>
-              <button
-                type="button"
-                onClick={() => quickFill('siswa1', '123456', 'CBT26A')}
-                className="px-2 py-2 rounded-lg bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-xs font-semibold text-slate-700 transition-colors"
-              >
-                Siswa 1
-              </button>
-            </div>
-          </div>
         </div>
       </div>
     </div>
