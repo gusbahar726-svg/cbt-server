@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+/* Anti-cheat protection class applied during student exam */
+.exam-protected {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.exam-protected img {
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

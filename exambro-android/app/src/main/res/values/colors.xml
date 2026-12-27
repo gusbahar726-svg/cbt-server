@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_dark">#0F172A</color>
+    <color name="brand_primary">#1D4ED8</color>
+    <color name="brand_primary_dark">#1E3A8A</color>
+    <color name="brand_accent">#38BDF8</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_muted">#64748B</color>
+    <color name="status_emerald">#059669</color>
+    <color name="status_rose">#E11D48</color>
+</resources>

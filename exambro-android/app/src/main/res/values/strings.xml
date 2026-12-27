@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CBT Exambro SDN 251</string>
+    <string name="school_subtitle">Ujian Digital Anti-Curang</string>
+    <string name="default_server_url">https://</string>
+    <string name="default_exit_pin">2026</string>
+    <string name="url_hint">Contoh: https://cbt-sekolah.trycloudflare.com</string>
+    <string name="btn_start_exam">Masuk Ruang Ujian</string>
+    <string name="security_note">Mode Kiosk aktif: layar dikunci, screenshot &amp; split-screen diblokir selama ujian berlangsung.</string>
+</resources>
